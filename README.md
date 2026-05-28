@@ -1,2 +1,2 @@
 # learnbranch
-ini diedit oleh backend
+Ini diedit oleh Backend dan Frontend
